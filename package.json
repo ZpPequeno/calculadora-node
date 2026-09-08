@@ -1,0 +1,9 @@
+{
+  "name": "calculadora-node",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Calculadora interativa no terminal feita com JavaScript e Node.js",
+  "type": "module",
+  "scripts": { "start": "node index.js", "test": "node --test" },
+  "engines": { "node": ">=20" }
+}
