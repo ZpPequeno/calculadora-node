@@ -18,7 +18,7 @@ export async function POST(request:Request){
    const code=payload.error?.code||'';console.error('OpenAI exercise request failed',{status:upstream.status,code,type:payload.error?.type});
    if(upstream.status===401)return Response.json({error:'A chave da IA foi recusada. Confira se a chave ativa está correta.'},{status:502});
    if(upstream.status===403)return Response.json({error:'O projeto da IA não permite esta solicitação. Confira o acesso ao modelo.'},{status:502});
-   if(upstream.status===429&&code==='insufficient_quota')return Response.json({error:'A conta da API está sem cota disponível. Confira o faturamento da OpenAI.'},{status:502});
+   if(upstream.status===429&&['insufficient_quota','credit_balance_exhausted'].includes(code))return Response.json({error:'A conta da API está sem crédito disponível. Confira o faturamento da OpenAI.'},{status:502});
    if(upstream.status===429)return Response.json({error:'A IA atingiu o limite temporário de solicitações. Aguarde um pouco e tente novamente.'},{status:502});
    return Response.json({error:'Não foi possível resolver o arquivo agora. Tente novamente em instantes.'},{status:502});
   }
