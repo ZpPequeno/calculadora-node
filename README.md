@@ -13,6 +13,8 @@ duas versões.
 
 ## Versão web (Violeta)
 
+![Print da versão web Violeta](docs/print-web.png)
+
 Interface responsiva com soma, subtração, multiplicação, divisão, potência,
 porcentagem e histórico da sessão. Use os botões ou o teclado; Enter calcula,
 Backspace apaga e Escape limpa. As operações encadeadas são resolvidas em
