@@ -4,6 +4,13 @@
   "private": true,
   "description": "Calculadora interativa no terminal feita com JavaScript e Node.js",
   "type": "module",
-  "scripts": { "start": "node index.js", "test": "node --test" },
-  "engines": { "node": ">=20" }
+  "license": "MIT",
+  "author": "João Vitor Rodrigues Varela da Silva",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
 }
